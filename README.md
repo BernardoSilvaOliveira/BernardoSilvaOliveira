@@ -1,4 +1,4 @@
-<h1>Hi, i'm <a  href="https://github.com/lcamaraol/">Camarao. </a> <img  src="https://www.gamerview.com.br/wp-content/uploads/2019/12/dark-souls.gif" width="50px"></h1>
+<h1>Hi, i'm <a  href="https://github.com/lcamaraol/">Bernardo </a> <img  src="https://www.gamerview.com.br/wp-content/uploads/2019/12/dark-souls.gif" width="50px"></h1>
 
 Não há muitas coisas aqui mas, seja bem vindo.<br>
 - Formado em Ciencia da Computação na UNIFESO.<br>
